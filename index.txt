@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Earth Research Initiative</title>
+<meta name="description" content="Open Earth Research Initiative (OERI) is an open, non-profit research group in Dehradun, India, studying the climate and hydrological patterns of India.">
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--surface:#f7fbfb;--ink:#21485e;--muted:#5f7682;--line:#e3eeef;--accent:#14979a;--accent2:#e2a85f;--soft:#eef7f6;--btn:#14979a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.6}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+</style>
+</head>
+<body>
+<header>
+<div style="border-bottom:1px solid var(--line);background:var(--surface)">
+<div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;flex-wrap:wrap">
+<div style="display:flex;align-items:center;gap:10px">
+<img src="icon.png" alt="OERI logo" width="44" height="44" style="display:block;background:#fff;border-radius:50%;padding:2px;flex:none">
+<span style="display:flex;flex-direction:column;line-height:1.15"><strong style="font-size:19px;letter-spacing:.5px;color:var(--ink)">OERI</strong><span style="font-size:12px;color:var(--accent);font-weight:600">Open Earth Research Initiative</span></span>
+</div>
+<nav style="display:flex;gap:18px;font-size:14px;flex-wrap:wrap">
+<a href="#about" style="color:var(--ink);text-decoration:none">About</a>
+<a href="#research" style="color:var(--ink);text-decoration:none">Research</a>
+<a href="#open" style="color:var(--ink);text-decoration:none">Open science</a>
+<a href="#join" style="color:var(--ink);text-decoration:none">Join us</a>
+<a href="#contact" style="color:var(--ink);text-decoration:none">Contact</a>
+</nav>
+</div>
+</div>
+<div class="wrap" style="padding:56px 16px 56px">
+<img src="icon.png" alt="" width="104" height="104" style="display:block;background:#fff;border-radius:50%;padding:4px;margin-bottom:22px">
+<p style="margin:0 0 10px;color:var(--accent);font-weight:600;font-size:13px;letter-spacing:1.5px;text-transform:uppercase">Dehradun, India · Open, non-profit research</p>
+<h1 style="margin:0 0 16px;font-size:clamp(32px,6vw,54px);line-height:1.1;max-width:780px">Open Earth Research Initiative</h1>
+<p style="margin:0 0 28px;font-size:clamp(17px,2.4vw,21px);color:var(--muted);max-width:680px">Uncovering the climate and hydrological patterns of India with satellite data, climate models and machine learning, and sharing the methods openly so other researchers can build on them.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap">
+<a href="#research" style="background:var(--btn);color:#fff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600">See our research</a>
+<a href="#join" style="border:1px solid var(--accent);color:var(--accent);text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600">Work with us</a>
+</div>
+</div>
+</header>
+
+<style>
+.sec{padding:56px 0;border-top:1px solid var(--line)}
+.sec h2{font-size:clamp(24px,4vw,32px);margin:0 0 12px}
+.lead{color:var(--muted);max-width:720px;margin:0 0 28px;font-size:17px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{margin:0 0 8px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--accent);background:var(--soft);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+</style>
+<section id="about" class="sec">
+<div class="wrap">
+<h2>About OERI</h2>
+<p class="lead">OERI is an independent, open-source research group based in Dehradun. We study how water and climate are changing across India, with a special focus on drylands like the Luni River Basin in western Rajasthan, and we help new researchers grow their own work.</p>
+<div class="grid">
+<div class="card"><h3>Why we exist</h3><p>Good hydro-climate research in India often stays locked in closed data and unpublished code. We want our data pipelines, models and findings to be open and reusable.</p></div>
+<div class="card"><h3>How we work</h3><p>A small team of more than five researchers working remotely, combining field knowledge of the regions we study with satellite and modelling tools.</p></div>
+<div class="card"><h3>Where we are</h3><p>Early days. Our first research projects started in 2026, and our first results have been submitted to international conferences, including AGU 2026.</p></div>
+</div>
+</div>
+</section>
+
+<section id="research" class="sec">
+<div class="wrap">
+<h2>Research</h2>
+<p class="lead">Current projects. Titles are working titles while the papers take shape.</p>
+<div class="grid">
+<div class="card"><span class="tag">Evapotranspiration</span><h3>Future evapotranspiration across India</h3><p>Projecting evapotranspiration under changing land use and land cover for different SSP climate scenarios, using hybrid physics and machine learning models.</p></div>
+<div class="card"><span class="tag">Groundwater</span><h3>Groundwater potential mapping of India</h3><p>A country-wide map of groundwater potential, comparing machine learning and deep learning against the classic AHP method.</p></div>
+<div class="card"><span class="tag">Resilience</span><h3>Groundwater Resilience Index</h3><p>An index to compare how well groundwater systems in Indian river basins can absorb and recover from stress such as drought and pumping.</p></div>
+<div class="card"><span class="tag">Drylands</span><h3>Hydro-environmental regimes in drylands</h3><p>Using AI and Earth observation to find the regimes a dryland's water and environment settle into, and the transitions between them.</p></div>
+</div>
+<p style="margin:24px 0 0;color:var(--muted);font-size:15px"><strong style="color:var(--ink)">Tools we use:</strong> Google Earth Engine, GRACE and GRACE-FO satellite gravimetry, CMIP6 climate projections, XGBoost, Random Forest and LSTM models.</p>
+</div>
+</section>
+
+<section id="open" class="sec">
+<div class="wrap">
+<h2>Open science</h2>
+<p class="lead">Everything we can share, we share.</p>
+<div class="grid">
+<div class="card"><h3>Open code</h3><p>Analysis scripts and model code are shared on <a href="https://github.com/open-earth-research">our GitHub</a>.</p></div>
+<div class="card"><h3>Open data</h3><p>Processed datasets behind our papers will be released alongside them, with clear documentation.</p></div>
+<div class="card"><h3>Publications</h3><p>Papers and conference abstracts will be listed here as they are published. <em>[List to be added]</em></p></div>
+</div>
+</div>
+</section>
+
+<section id="join" class="sec">
+<div class="wrap">
+<div style="background:var(--soft);border-radius:16px;padding:32px 24px">
+<h2>Work with us</h2>
+<p class="lead" style="margin-bottom:16px">We welcome students and early-career researchers who want to work on hydrology, climate or remote sensing in India. We help new researchers shape their questions, learn the tools and get their work published.</p>
+<p style="margin:0;color:var(--muted)">Write to us at <a href="mailto:openearthresearch@gmail.com"><strong>openearthresearch@gmail.com</strong></a> with a few lines about yourself and what you'd like to work on.</p>
+</div>
+</div>
+</section>
+
+<section id="contact" class="sec">
+<div class="wrap">
+<h2>Contact</h2>
+<div class="grid">
+<div class="card"><h3>Lead researcher</h3><p>Surender Pal (Suri), independent researcher, hydrology and climatology</p></div>
+<div class="card"><h3>Location</h3><p>Dehradun, Uttarakhand, India</p></div>
+<div class="card"><h3>Email and links</h3><p><a href="mailto:openearthresearch@gmail.com">openearthresearch@gmail.com</a><br><a href="https://github.com/open-earth-research">github.com/open-earth-research</a><br>ORCID: [to be added]</p></div>
+</div>
+</div>
+</section>
+
+<footer style="border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px">
+<div class="wrap">© 2026 Open Earth Research Initiative · Open, non-profit research from Dehradun, India</div>
+</footer>
+</body>
+</html>
